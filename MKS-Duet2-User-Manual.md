@@ -14,6 +14,7 @@ Makerbase 32 bit Cloned duet 2 wifi V1.04 board with 4.3 or 7.0 Pandue touch scr
 # Duet2v1.04 board display
 ![Duet2v1.04](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/Duet2v1.04.png)
 # PanelDue board display
+![PanelDue](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/PanelDue.png)
 
 # Duet2v1.04 dimensions
 ![Duet2v1.04_SIZE](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/Duet2v1.04_SIZE.png)
