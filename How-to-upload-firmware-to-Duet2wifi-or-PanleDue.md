@@ -22,3 +22,8 @@
 - If you upload new firmware to PanleDue board, you may be find it is the screen mirrored image or rotated 180 degrees. Don't worry, please do the following
 - Setup select mirror display or invert display
 ![6_PANLEDUE](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/6_PANLEDUE.png)
+
+# Note
+- Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
+- For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
+![](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_FGA.png)
