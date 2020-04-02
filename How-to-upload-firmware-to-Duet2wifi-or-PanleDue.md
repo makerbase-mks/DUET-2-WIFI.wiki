@@ -12,7 +12,7 @@
 ![2_CONNECT_BOARD](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/2_CONNECT_BOARD.png)
 - Setting and upload firmware
 ![3_UPOLAD](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/3_UPOLAD.png)
-- Copy config to TF card
+- Copy config to TF card. Of course, you can download mks provided [template file](https://raw.githubusercontent.com/makerbase-mks/DUET-2-WIFI/master/firmware/SD%20card%20catalog%20template%EF%BC%88%E7%9B%AE%E5%BD%95%E6%A8%A1%E6%9D%BF%EF%BC%89.rar) 
 ![4_TF_FILE](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/4_TF_FILE.png)
 - Test is OK
 ![5_TEST_OK1](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/5_TEST_OK1.png)
