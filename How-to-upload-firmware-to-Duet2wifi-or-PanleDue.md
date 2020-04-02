@@ -1,8 +1,24 @@
 # How to upload firmware to Duet2wifi or PanleDue
-If you want to burn the firmware to the motherboard yourself, you can refer to the following tutorial. Duet2wifi and PanleDue (4.3inch firmware) sold by MKS has firmware
+- If you want to burn the firmware to the motherboard yourself, you can refer to the following tutorial. Duet2wifi and PanleDue (4.3inch firmware) sold by MKS has firmware
+- If you accidentally pressed the ERASE button, then you need to use this method to update the firmware for the motherboard
+
 # Install SAM-BA v2.18
 - Download [SAM-BA v2.18](https://raw.githubusercontent.com/makerbase-mks/DUET-2-WIFI/master/software/SAM-BA%20v2.18%20for%20Windows.rar)
-- Install SAM-BA v2.18
+- Install SAM-BA v2.18 and connect board by usb, you can look it like this.
+![1_COM](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/1_COM.png)
 
 # Connect board(Duet2wifi as Example)
-- 
+- Connect board by USB
+![2_CONNECT_BOARD](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/2_CONNECT_BOARD.png)
+- Setting and upload firmware
+![3_UPOLAD](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/3_UPOLAD.png)
+- Copy config to TF card
+![4_TF_FILE](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/4_TF_FILE.png)
+- Test is OK
+![5_TEST_OK1](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/5_TEST_OK1.png)
+![5_TEST_OK2](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/5_TEST_OK2.png)
+
+# PanleDue with 4.3 or 7.0inch screen display
+- If you upload new firmware to PanleDue board, you may be find it is the screen mirrored image or rotated 180 degrees. Don't worry, please do the following
+- Setup select mirror display or invert display
+![6_PANLEDUE](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/6_PANLEDUE.png)
