@@ -1,6 +1,6 @@
 # How to upload firmware to Duet2wifi or PanleDue
 - If you want to burn the firmware to the motherboard yourself, you can refer to the following tutorial. Duet2wifi and PanleDue (4.3inch firmware) sold by MKS has firmware
-- If you accidentally pressed the ERASE button, then you need to use this method to update the firmware for the motherboard
+- If you accidentally pressed the ERASE button, then you need to use this method to update the firmware for the motherboard![0_V103_ERASE](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/0_V103_ERASE.png)![0_V104_ERASE](https://github.com/makerbase-mks/DUET-2-WIFI/blob/master/hardware/Image/0_V104_ERASE.png)
 
 # Install SAM-BA v2.18
 - Download [SAM-BA v2.18](https://raw.githubusercontent.com/makerbase-mks/DUET-2-WIFI/master/software/SAM-BA%20v2.18%20for%20Windows.rar)
