@@ -25,4 +25,4 @@ Duet2v1.04, Duex5v0.9a, PanelDue and so on
   - [Withe Duex5](With_Duex5)
   - [With IR PROBE](With_IR_PROBE)
 
-- [Tutorials Video](Video_Tutorials)
+- Tutorials Video
