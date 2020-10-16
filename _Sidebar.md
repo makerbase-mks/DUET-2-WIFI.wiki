@@ -1,3 +1,4 @@
+- [Duet2wifi Wiki](Home)
 - Hardware description
   - [Duet2v1.04](Hardware_Duet2v1.04)
   - [PanelDue](Hardware_PanelDue)
