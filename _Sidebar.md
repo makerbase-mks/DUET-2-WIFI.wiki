@@ -1,5 +1,6 @@
 - [Duet2wifi Wiki](Home)
 - Hardware description
+  - [Duet2v1.03](Hardware_Duet2v1.03)
   - [Duet2v1.04](Hardware_Duet2v1.04)
   - [PanelDue](Hardware_PanelDue)
   - [MKS SSD1963_43](Hardware_MKS_SSD1963_43)
